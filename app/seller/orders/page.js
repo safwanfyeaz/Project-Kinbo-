@@ -1,0 +1,9 @@
+"use client";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
+export default function SellerOrdersRedirect() {
+  const router = useRouter();
+  useEffect(() => { router.replace("/seller"); }, [router]);
+  return <p>Opening the seller panel…</p>;
+}
